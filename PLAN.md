@@ -68,10 +68,10 @@ Ten esta tabla a mano durante las primeras semanas:
 **Objetivo:** tener un entorno cómodo y entender Cargo.
 
 - [x] Instala Rust con `rustup`: https://rustup.rs
-- [ ] Crea el hábito sin editor inteligente: `cargo fmt` para formatear y `cargo check` / `cargo clippy` para ver errores
-- [ ] Lee el capítulo 1 del libro (instalación, Hello World, Cargo)
-- [ ] Ejecuta y entiende: `cargo new`, `cargo run`, `cargo build --release`, `cargo check`, `cargo test`, `cargo fmt`, `cargo clippy`, `cargo doc --open`
-- [ ] Instala Rustlings y haz el primer ejercicio
+- [x] Crea el hábito sin editor inteligente: `cargo fmt` para formatear y `cargo check` / `cargo clippy` para ver errores
+- [x] Lee el capítulo 1 del libro (instalación, Hello World, Cargo)
+- [x] Ejecuta y entiende: `cargo new`, `cargo run`, `cargo build --release`, `cargo check`, `cargo test`, `cargo fmt`, `cargo clippy`, `cargo doc --open`
+- [x] Instala Rustlings y haz el primer ejercicio
 - [ ] Crea un repositorio `aprendiendo-rust` en GitHub donde vas a subir todo
 
 **Checkpoint:** puedes crear un proyecto nuevo, añadir una dependencia (por ejemplo `rand`) en `Cargo.toml` y usarla.

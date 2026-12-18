@@ -3,7 +3,7 @@
 **Fecha de inicio:** 2026-11-30
 **Fase actual:** Fase 0: Preparación
 **Semana actual:** 0
-**Siguiente paso:** Leer el capítulo 1 del libro (instalación, Hello World, Cargo)
+**Siguiente paso:** Subir la carpeta a un repositorio de GitHub y hacer el checkpoint de la Fase 0
 
 ---
 
@@ -13,6 +13,9 @@ _(Claude anota aquí cada tema o ejercicio terminado, con la fecha)_
 | Fecha | Fase / Semana | Qué terminé |
 |---|---|---|
 | 2026-11-30 | Fase 0 | Instalé Rust con rustup (1.100.1) |
+| 2026-12-18 | Fase 0 | Capítulo 1: Hello World con rustc y primer proyecto con Cargo |
+| 2026-12-18 | Fase 0 | Comandos de Cargo: new, run, build --release, check, test, fmt, clippy, doc |
+| 2026-12-18 | Fase 0 | Rustlings instalado (local, en .tools); intro1 e intro2 |
 
 ---
 
