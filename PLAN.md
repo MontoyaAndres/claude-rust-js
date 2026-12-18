@@ -72,7 +72,7 @@ Ten esta tabla a mano durante las primeras semanas:
 - [x] Lee el capítulo 1 del libro (instalación, Hello World, Cargo)
 - [x] Ejecuta y entiende: `cargo new`, `cargo run`, `cargo build --release`, `cargo check`, `cargo test`, `cargo fmt`, `cargo clippy`, `cargo doc --open`
 - [x] Instala Rustlings y haz el primer ejercicio
-- [ ] Crea un repositorio `aprendiendo-rust` en GitHub donde vas a subir todo
+- [x] Sube la carpeta a un repositorio en GitHub (`claude-rust-js`)
 
 **Checkpoint:** puedes crear un proyecto nuevo, añadir una dependencia (por ejemplo `rand`) en `Cargo.toml` y usarla.
 

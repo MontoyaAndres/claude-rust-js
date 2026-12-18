@@ -1,9 +1,9 @@
 # 📈 Mi progreso en Rust
 
 **Fecha de inicio:** 2026-11-30
-**Fase actual:** Fase 0: Preparación
-**Semana actual:** 0
-**Siguiente paso:** Subir la carpeta a un repositorio de GitHub y hacer el checkpoint de la Fase 0
+**Fase actual:** Fase 1: Fundamentos
+**Semana actual:** 1
+**Siguiente paso:** Capítulo 2 del libro: el juego de adivinar el número
 
 ---
 
@@ -16,18 +16,20 @@ _(Claude anota aquí cada tema o ejercicio terminado, con la fecha)_
 | 2026-12-18 | Fase 0 | Capítulo 1: Hello World con rustc y primer proyecto con Cargo |
 | 2026-12-18 | Fase 0 | Comandos de Cargo: new, run, build --release, check, test, fmt, clippy, doc |
 | 2026-12-18 | Fase 0 | Rustlings instalado (local, en .tools); intro1 e intro2 |
+| 2026-12-18 | Fase 0 | Repositorio en GitHub con .gitignore |
+| 2026-12-18 | Fase 0 | Checkpoint superado (proyecto `dado` con `rand`) |
 
 ---
 
 ## 🧱 Conceptos que me costaron
 _(Para repasarlos más adelante)_
 
--
+- 2026-12-18: diferencia entre `cargo check`, `cargo clippy` y `cargo fmt` (checkpoint de la Fase 0)
 
 ---
 
 ## 🏁 Checkpoints superados
-- [ ] Fase 0: Preparación
+- [x] Fase 0: Preparación (2026-12-18)
 - [ ] Fase 1: Fundamentos
 - [ ] Fase 2: Rust práctico
 - [ ] Fase 3: Rust intermedio
