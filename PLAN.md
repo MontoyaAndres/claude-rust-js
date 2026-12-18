@@ -83,7 +83,7 @@ Ten esta tabla a mano durante las primeras semanas:
 ### Semana 1: Sintaxis básica y el primer juego
 **Lectura:** libro, capítulos 2 y 3
 
-- [ ] Capítulo 2: el juego de adivinar el número (escríbelo tú, no lo copies)
+- [x] Capítulo 2: el juego de adivinar el número (escríbelo tú, no lo copies)
 - [ ] Capítulo 3: variables, mutabilidad, *shadowing*, tipos escalares y compuestos, funciones, control de flujo
 - [ ] Rustlings: `variables`, `functions`, `if`, `primitive_types`
 
